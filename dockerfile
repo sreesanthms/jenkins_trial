@@ -2,8 +2,8 @@ FROM eclipse-temurin:17-jdk
 
 WORKDIR /app
 
-COPY Main.java .
+COPY . .
 
-RUN javac main.java
+RUN javac Main.java
 
-CMD ["java", "main"]
+CMD ["java", "Main"]
